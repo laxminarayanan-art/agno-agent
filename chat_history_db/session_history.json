@@ -1,0 +1,205 @@
+[
+  {
+    "session_id": "session_1",
+    "agent_id": "my-agent-with-memory",
+    "team_id": null,
+    "user_id": null,
+    "workflow_id": null,
+    "session_data": {
+      "session_state": {},
+      "session_metrics": {
+        "input_tokens": 409,
+        "output_tokens": 464,
+        "total_tokens": 873,
+        "details": {
+          "model": [
+            {
+              "input_tokens": 409,
+              "output_tokens": 464,
+              "total_tokens": 873,
+              "id": "claude-sonnet-4-6",
+              "provider": "Anthropic",
+              "provider_metrics": {
+                "service_tier": "standard"
+              }
+            }
+          ]
+        }
+      }
+    },
+    "metadata": null,
+    "agent_data": {
+      "name": "my_agent_with_memory",
+      "agent_id": "my-agent-with-memory",
+      "model": {
+        "provider": "Anthropic",
+        "name": "Claude",
+        "id": "claude-sonnet-4-6",
+        "max_tokens": 8192,
+        "cache_system_prompt": false,
+        "extended_cache_time": false
+      }
+    },
+    "runs": [
+      {
+        "run_id": "d974482f-870e-47fa-a4f6-2a968e96acef",
+        "agent_id": "my-agent-with-memory",
+        "agent_name": "my_agent_with_memory",
+        "session_id": "session_1",
+        "content": "# The Current Scenario of Generative AI\n\nGenerative AI (GenAI) has emerged as one of the most transformative technologies of the 21st century, reshaping industries and redefining human-machine interaction. Powered by large language models (LLMs) like GPT-4, Gemini, and Claude, GenAI is revolutionizing content creation, software development, healthcare, education, and business operations.\n\nMajor technology giants, including **Google, Microsoft, OpenAI, and Meta**, are heavily investing in GenAI research and deployment, triggering an unprecedented AI arms race. Enterprises are rapidly adopting GenAI tools to enhance productivity, automate repetitive tasks, and drive innovation.\n\nHowever, the technology also faces significant **challenges and concerns**, including misinformation, deepfakes, copyright infringement, data privacy, and ethical biases. Governments worldwide are scrambling to establish regulatory frameworks to ensure responsible AI development and usage.\n\nThe **multimodal capabilities** of modern GenAI systems \u2014 processing text, images, audio, and video simultaneously \u2014 are expanding its application horizons dramatically. Meanwhile, open-source models are democratizing access, enabling smaller organizations to leverage AI capabilities.\n\nWith the global GenAI market projected to reach **hundreds of billions of dollars** by 2030, the technology stands at a pivotal crossroads, balancing immense opportunity with critical responsibility for society's future.",
+        "content_type": "str",
+        "model": "claude-sonnet-4-6",
+        "model_provider": "Anthropic",
+        "session_state": {},
+        "created_at": 1772972794,
+        "status": "COMPLETED",
+        "metrics": {
+          "input_tokens": 45,
+          "output_tokens": 309,
+          "total_tokens": 354,
+          "time_to_first_token": 0.8016524169943295,
+          "duration": 6.641647958982503,
+          "details": {
+            "model": [
+              {
+                "input_tokens": 45,
+                "output_tokens": 309,
+                "total_tokens": 354,
+                "id": "claude-sonnet-4-6",
+                "provider": "Anthropic",
+                "provider_metrics": {
+                  "service_tier": "standard"
+                }
+              }
+            ]
+          }
+        },
+        "events": [],
+        "messages": [
+          {
+            "id": "96f59487-e17a-4d70-aefc-0a446c4c0333",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1772972794
+          },
+          {
+            "id": "fdb746db-b135-496b-b7af-67e24eaa6270",
+            "content": "Generate a 200 word summary on the current scenario of GenAI with heading",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1772972794
+          },
+          {
+            "id": "ea05c20d-66f2-40d5-9dd2-8a679622ef4c",
+            "content": "# The Current Scenario of Generative AI\n\nGenerative AI (GenAI) has emerged as one of the most transformative technologies of the 21st century, reshaping industries and redefining human-machine interaction. Powered by large language models (LLMs) like GPT-4, Gemini, and Claude, GenAI is revolutionizing content creation, software development, healthcare, education, and business operations.\n\nMajor technology giants, including **Google, Microsoft, OpenAI, and Meta**, are heavily investing in GenAI research and deployment, triggering an unprecedented AI arms race. Enterprises are rapidly adopting GenAI tools to enhance productivity, automate repetitive tasks, and drive innovation.\n\nHowever, the technology also faces significant **challenges and concerns**, including misinformation, deepfakes, copyright infringement, data privacy, and ethical biases. Governments worldwide are scrambling to establish regulatory frameworks to ensure responsible AI development and usage.\n\nThe **multimodal capabilities** of modern GenAI systems \u2014 processing text, images, audio, and video simultaneously \u2014 are expanding its application horizons dramatically. Meanwhile, open-source models are democratizing access, enabling smaller organizations to leverage AI capabilities.\n\nWith the global GenAI market projected to reach **hundreds of billions of dollars** by 2030, the technology stands at a pivotal crossroads, balancing immense opportunity with critical responsibility for society's future.",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 45,
+              "output_tokens": 309,
+              "total_tokens": 354,
+              "time_to_first_token": 0.8029284169897437,
+              "provider_metrics": {
+                "service_tier": "standard"
+              }
+            },
+            "created_at": 1772972794
+          }
+        ],
+        "citations": {
+          "raw": [],
+          "urls": [],
+          "documents": []
+        },
+        "input": {
+          "input_content": "Generate a 200 word summary on the current scenario of GenAI with heading"
+        }
+      },
+      {
+        "run_id": "5c6b7557-7dcb-464f-b717-664d6d6327f8",
+        "agent_id": "my-agent-with-memory",
+        "agent_name": "my_agent_with_memory",
+        "session_id": "session_1",
+        "content": "We are talking about **Generative AI (GenAI)**.\n\nSpecifically, the summary covered the following key aspects:\n\n- \ud83e\udd16 **Definition** - What Generative AI is and its major models\n- \ud83c\udfe2 **Industry Adoption** - How enterprises and tech giants are investing in it\n- \u26a0\ufe0f **Challenges** - Ethical concerns, misinformation, and privacy issues\n- \ud83c\udf10 **Regulations** - Government efforts to regulate AI\n- \ud83d\udd2e **Future Outlook** - Market growth and potential of GenAI\n\nWould you like to explore any specific aspect of **Generative AI** in more detail?",
+        "content_type": "str",
+        "model": "claude-sonnet-4-6",
+        "model_provider": "Anthropic",
+        "session_state": {},
+        "created_at": 1772972801,
+        "status": "COMPLETED",
+        "metrics": {
+          "input_tokens": 364,
+          "output_tokens": 155,
+          "total_tokens": 519,
+          "time_to_first_token": 0.8128922079922631,
+          "duration": 3.8692182079830673,
+          "details": {
+            "model": [
+              {
+                "input_tokens": 364,
+                "output_tokens": 155,
+                "total_tokens": 519,
+                "id": "claude-sonnet-4-6",
+                "provider": "Anthropic",
+                "provider_metrics": {
+                  "service_tier": "standard"
+                }
+              }
+            ]
+          }
+        },
+        "messages": [
+          {
+            "id": "0e2ad982-3540-415a-9a3e-11f4829b46c1",
+            "content": "<additional_information>\n- Use markdown to format your answers.\n</additional_information>",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "system",
+            "created_at": 1772972801
+          },
+          {
+            "id": "72d912ad-ff17-4766-b57b-0940db1088b0",
+            "content": "what topic are we talking about?",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "user",
+            "created_at": 1772972801
+          },
+          {
+            "id": "e516d191-d6e8-43cf-b78f-9aa95b212bfc",
+            "content": "We are talking about **Generative AI (GenAI)**.\n\nSpecifically, the summary covered the following key aspects:\n\n- \ud83e\udd16 **Definition** - What Generative AI is and its major models\n- \ud83c\udfe2 **Industry Adoption** - How enterprises and tech giants are investing in it\n- \u26a0\ufe0f **Challenges** - Ethical concerns, misinformation, and privacy issues\n- \ud83c\udf10 **Regulations** - Government efforts to regulate AI\n- \ud83d\udd2e **Future Outlook** - Market growth and potential of GenAI\n\nWould you like to explore any specific aspect of **Generative AI** in more detail?",
+            "from_history": false,
+            "stop_after_tool_call": false,
+            "role": "assistant",
+            "metrics": {
+              "input_tokens": 364,
+              "output_tokens": 155,
+              "total_tokens": 519,
+              "time_to_first_token": 0.8118939580162987,
+              "provider_metrics": {
+                "service_tier": "standard"
+              }
+            },
+            "created_at": 1772972801
+          }
+        ],
+        "citations": {
+          "raw": [],
+          "urls": [],
+          "documents": []
+        },
+        "input": {
+          "input_content": "what topic are we talking about?"
+        }
+      }
+    ],
+    "summary": null,
+    "created_at": 1772972794,
+    "updated_at": 1772972805,
+    "session_type": "agent"
+  }
+]
